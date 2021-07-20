@@ -30,27 +30,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
-# Template
-
-## [<version>] - <yyyy>-<mm>-<dd>
-### Added
-- Section
-
-### Changed
-- Section
-
-### Deprecated
-- Section
-
-### Removed
-- Section
-
-### Fixed
-- Section
-
-### Security
-- Section
-
 
 ## [1.1.0] - 2021-07-19
 ### Added
