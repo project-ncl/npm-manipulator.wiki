@@ -30,6 +30,31 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
+## [1.3.2] - 2026-02-13
+### Fixed
+- Existing versions endpoint was accidentally replaced as part of the rename
+
+## [1.3.1] - 2026-02-13
+### Fixed
+- jackson-databind and jackson-core libs are not compatible, which makes the npm-manipulator crash
+
+## [1.3.0] - 2026-02-05
+## Added
+- Add pre/post script execution
+
+### Changed
+- NCL-9314 Project renaming
+
+## [1.2.0] - 2025-02-27
+## Added
+- [NCLSUP-1231] Add an option to replace the community version before apllying the incremental suffix
+
+### Changed
+- Switch to JDK 11
+
+## [1.1.1] - 2023-05-18
+## Added
+- [NCL-7444] Add OpenTelemetry Instrumentation
 
 ## [1.1.0] - 2021-07-19
 ### Added
